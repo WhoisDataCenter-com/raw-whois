@@ -1,4 +1,4 @@
-# Free Raw WHOIS API
+# Raw WHOIS
 
 Get the original WHOIS text for any domain name with the WhoisDataCenter Raw WHOIS API.
 
